@@ -1,0 +1,16 @@
+{
+  "name": "Wallsebxs",
+  "short_name": "Wallsebxs",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eaf4ff",
+  "theme_color": "#eaf4ff",
+  "icons": [
+    {
+      "src": "assets/wallsebxs-logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

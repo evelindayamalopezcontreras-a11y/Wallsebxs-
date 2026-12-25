@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#eaf4ff"><meta name="description" content="Wallsebxs — wallpapers para personalizar tu móvil">
+  <link rel="manifest" href="manifest.json"><link rel="icon" type="image/png" href="assets/wallsebxs-logo.png"><link rel="apple-touch-icon" href="assets/wallsebxs-logo.png"><link rel="stylesheet" href="styles.css">
+  <title>Wallsebxs</title>
+</head>
+<body>
+  <div id="snow" aria-hidden="true"></div>
+  <section id="intro" class="intro">
+    <div class="intro-glow"></div><div class="glass intro-card">
+      <img class="intro-logo" src="assets/wallsebxs-logo.png" alt="Logo de Wallsebxs: zorrito y nombre en azul">
+      <p class="eyebrow">YOUR SCREEN, YOUR STYLE</p><p class="muted">Un universo de wallpapers para ti.</p>
+      <button id="enterBtn" class="primary intro-btn">Entrar <span>↗</span></button>
+    </div>
+    <div class="snow-note">✦  Winter glass experience  ✦</div>
+  </section>
+
+  <main id="app" class="app hidden">
+    <header class="topbar">
+      <div class="brand-lockup"><img src="assets/wallsebxs-logo.png" alt="Wallsebxs" class="mini-logo"><div><p class="eyebrow">DESCUBRE TU ESTILO</p><h1>wall<span>sebxs</span></h1></div></div>
+      <button id="accountBtn" class="icon-btn" aria-label="Cuenta">◉</button>
+    </header>
+    <section class="welcome glass">
+      <div><p class="eyebrow">COLECCIÓN DESTACADA</p><h2>Haz tu pantalla<br>única.</h2><p class="muted">Fondos seleccionados para darle otro nivel a tu móvil.</p></div>
+      <div class="welcome-mark">✧</div>
+    </section>
+    <div class="search-wrap glass"><span>⌕</span><input id="search" placeholder="Buscar wallpapers..." autocomplete="off"></div>
+    <div class="section-head"><div><p class="eyebrow">GALERÍA</p><h2>Para ti</h2></div><span id="wallCount" class="count"></span></div>
+    <nav id="categories" class="chips">
+      <button class="chip active" data-cat="Todos">Todos</button>
+      <button class="chip" data-cat="Gaming">Gaming</button><button class="chip" data-cat="Anime">Anime</button>
+      <button class="chip" data-cat="Black & White">Black & White</button><button class="chip" data-cat="Dark">Dark</button>
+    </nav>
+    <section id="wallGrid" class="wall-grid"></section>
+    <section id="favoritesPanel" class="glass panel hidden"><h2>♡ Tus favoritos</h2><p class="muted">Guarda aquí los fondos que más te gusten.</p></section>
+    <section id="downloadsPanel" class="glass panel hidden"><h2>↓ Descargas</h2><p class="muted">Los wallpapers descargados se guardan en tu dispositivo.</p></section>
+    <footer class="footer">WALLSEBXS <span>•</span> MADE FOR YOUR SCREEN</footer>
+  </main>
+
+  <nav id="tabbar" class="tabbar glass hidden">
+    <button class="tab active" data-tab="home"><b>⌂</b><span>Inicio</span></button>
+    <button class="tab" data-tab="explore"><b>⌕</b><span>Explorar</span></button>
+    <button class="tab" data-tab="favorites"><b>♡</b><span>Favoritos</span></button>
+    <button class="tab" data-tab="downloads"><b>↓</b><span>Descargas</span></button>
+  </nav>
+
+  <div id="detail" class="detail hidden">
+    <header class="detail-head"><button id="backBtn" class="icon-btn">‹</button><span>Vista previa</span><button id="likeBtn" class="icon-btn">♡</button></header>
+    <img id="detailImage" class="detail-image" alt="Wallpaper seleccionado">
+    <div class="detail-info"><p class="eyebrow">WALLSEBXS COLLECTION</p><h2 id="detailTitle">Wallpaper</h2><p class="muted">Listo para darle un nuevo estilo a tu pantalla.</p></div>
+    <div class="detail-actions"><button id="downloadBtn" class="primary download-btn">↓ &nbsp; DESCARGAR</button>
+      <button id="supportBtn" class="support-btn"><span class="support-icon">♡</span> APOYARME</button>
+    </div>
+    <p class="tiny-note">Al descargar, el archivo se guardará en tu galería, en Imágenes/Wallsebxs.</p>
+  </div>
+
+  <div id="adminModal" class="modal hidden"><div class="glass modal-card">
+    <button id="closeAdmin" class="close">×</button><p class="eyebrow">ACCESO PRIVADO</p><h2>Panel administrador</h2>
+    <p class="muted">Inicia sesión con Google. Solo la cuenta autorizada podrá administrar fondos.</p>
+    <button id="googleLogin" class="primary">Continuar con Google</button>
+    <p id="authStatus" class="tiny-note">El acceso requiere configurar Firebase en este proyecto.</p>
+    <div id="adminTools" class="hidden"><label>Imagen<input id="adminFile" type="file" accept="image/*"></label><label>Nombre<input id="adminName" placeholder="Nombre del wallpaper"></label><label>Categoría<select id="adminCategory"><option>Gaming</option><option>Anime</option><option>Black & White</option><option>Dark</option></select></label><button id="uploadBtn" class="primary">Publicar wallpaper</button></div>
+  </div></div>
+  <script src="firebase-config.js"></script><script src="app.js"></script>
+</body></html>
